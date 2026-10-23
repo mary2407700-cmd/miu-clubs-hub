@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MIU Clubs Hub
 
 A frontend prototype of a centralized clubs platform for Misr International University students: discover clubs, follow their posts, apply when recruitment opens, track interview dates, and register for events. Includes Club Admin and Platform Admin dashboards.
@@ -72,3 +73,7 @@ This is deliberately a frontend prototype. Before production you would need:
 ## Routing
 
 The app uses `HashRouter` so deep links work on any static host and from a single HTML file. If you deploy behind a server that rewrites unknown paths to `index.html`, you can switch to `BrowserRouter` in `src/App.tsx`.
+=======
+# Web app
+
+>>>>>>> 8ff53d59f1cf8357529f5364c65b03e979540984
